@@ -1,6 +1,6 @@
 Welcome to the OpenLiberty Yoko wiki!
 
-link:Tracing[]
+link:Verbose_Trace[]
 
 
 
