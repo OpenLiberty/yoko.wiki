@@ -1,4 +1,6 @@
 Welcome to the OpenLiberty Yoko wiki!
 
+link:Tracing[]
+
 
 
