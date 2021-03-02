@@ -25,7 +25,7 @@ Here are the intended verbose settings:
 |===
 |`config` | GIOP settings? 
 |`fine`   | conversation (endpoints plus packet types and sizes)
-|`finer`  | parsed header + context (object key, service contexts, negotiated connection settings)
+|`finer`  | parsed header
 |`finest` | complete packet (hex / no ascii / no ebcdic)
 |===
 
@@ -65,6 +65,6 @@ Here are the intended verbose settings:
 |===
 |`config` | client/server request interceptors addition
 |`fine`   | 
-|`finer`  | 
-|`finest` | 
+|`finer`  | object key, service contexts
+|`finest` | negotiated contexts
 |===
